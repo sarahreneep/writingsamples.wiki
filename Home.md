@@ -9,8 +9,6 @@ Here is my text.
 
 ## Heading 2
 
-
-
 [sarahrnee@gmail.com](mailto:sarahrnee@gmail.com)
 
 ### Heading 3
