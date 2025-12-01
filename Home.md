@@ -1,8 +1,8 @@
 # Heading 1
 
 # Table of Contents
-1. [My Topic Title](#My-Topic-Title)
-2. [My Topic Subtitle](#My-Topic-Subtitle)
+1. [Heading 1](#Heading-1)
+2. [Heading 2](#Heading-2)
 
 
 |Agenda|Description|Date|
